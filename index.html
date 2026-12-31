@@ -7,18 +7,21 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
     body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
-    header { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #1e293b, #0f172a); border-bottom: 1px solid #334155; }
+    header { text-align: center; padding: 50px 20px; background: linear-gradient(135deg, #1e293b, #0f172a); border-bottom: 1px solid #334155; }
+    .avatar { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid #38bdf8; margin-bottom: 14px; }
     header h1 { font-size: 2.4rem; color: #38bdf8; }
     header p { color: #cbd5e1; margin-top: 8px; font-size: 1.1rem; }
     .links { margin-top: 20px; }
     .links a { display: inline-block; margin: 6px; padding: 10px 18px; background: #0284c7; color: #fff; text-decoration: none; border-radius: 6px; font-weight: 600; }
     .links a:hover { background: #0369a1; }
-    section { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    section { max-width: 960px; margin: 40px auto; padding: 0 20px; }
     h2 { color: #38bdf8; margin-bottom: 18px; border-bottom: 1px solid #334155; padding-bottom: 8px; }
     .skills { display: flex; flex-wrap: wrap; gap: 10px; }
     .skill { background: #1e293b; border: 1px solid #334155; padding: 8px 14px; border-radius: 20px; font-size: 0.95rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; }
+    .card img { width: 100%; height: 180px; object-fit: cover; background: #020617; border-bottom: 1px solid #334155; }
+    .card-body { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between; }
     .card h3 { color: #f1f5f9; margin-bottom: 10px; font-size: 1.15rem; }
     .card p { color: #94a3b8; font-size: 0.95rem; margin-bottom: 16px; }
     .card a { color: #38bdf8; text-decoration: none; font-weight: 600; }
@@ -28,6 +31,7 @@
 <body>
 
   <header>
+    <img class="avatar" src="images/profile.jpg" alt="Gopal S M" onerror="this.style.display='none'" />
     <h1>Gopal S M</h1>
     <p>Electrical & Electronics Engineering Student | Embedded Systems & IoT</p>
     <p>Tumakuru, Karnataka, India</p>
@@ -54,27 +58,36 @@
     <h2>Featured Projects</h2>
     <div class="grid">
       <div class="card">
-        <div>
-          <h3>Intelligent Traffic Management & Siren Recognition</h3>
-          <p>Selective ambulance siren recognition system built with ESP32 to prioritize emergency vehicle traffic flow.</p>
+        <img src="images/traffic-siren.jpg" alt="Traffic Siren System" onerror="this.style.display='none'" />
+        <div class="card-body">
+          <div>
+            <h3>Intelligent Traffic Management & Siren Recognition</h3>
+            <p>Selective ambulance siren recognition system built with ESP32 to prioritize emergency vehicle traffic flow.</p>
+          </div>
+          <a href="https://github.com" target="_blank">View Code on GitHub →</a>
         </div>
-        <a href="https://github.com" target="_blank">View Code on GitHub →</a>
       </div>
 
       <div class="card">
-        <div>
-          <h3>IoT Smart Parking System</h3>
-          <p>Automated parking prototype using NodeMCU ESP8266, IR sensors, and servo gates with real-time Firebase and ThingSpeak monitoring.</p>
+        <img src="images/smart-parking.jpg" alt="IoT Smart Parking System" onerror="this.style.display='none'" />
+        <div class="card-body">
+          <div>
+            <h3>IoT Smart Parking System</h3>
+            <p>Automated parking prototype using NodeMCU ESP8266, IR sensors, and servo gates with real-time Firebase and ThingSpeak monitoring.</p>
+          </div>
+          <a href="https://github.com" target="_blank">View Code on GitHub →</a>
         </div>
-        <a href="https://github.com" target="_blank">View Code on GitHub →</a>
       </div>
 
       <div class="card">
-        <div>
-          <h3>Automated Cattle Feeder</h3>
-          <p>Arduino-based autonomous line-following robot with ultrasonic stop detection and servo-controlled feed dispensing.</p>
+        <img src="images/cattle-feeder.jpg" alt="Automated Cattle Feeder" onerror="this.style.display='none'" />
+        <div class="card-body">
+          <div>
+            <h3>Automated Cattle Feeder</h3>
+            <p>Arduino-based autonomous line-following robot with ultrasonic stop detection and servo-controlled feed dispensing.</p>
+          </div>
+          <a href="https://github.com" target="_blank">View Code on GitHub →</a>
         </div>
-        <a href="https://github.com" target="_blank">View Code on GitHub →</a>
       </div>
     </div>
   </section>
